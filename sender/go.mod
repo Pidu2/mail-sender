@@ -5,14 +5,14 @@ go 1.26.0
 toolchain go1.27.5
 
 require (
-	golang.org/x/net v0.64.0
+	golang.org/x/net v0.65.0
 	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
 
 require (
 	github.com/golang/protobuf v1.5.4 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	google.golang.org/genproto v0.0.0-20200526211855-cb27e3aa2013 // indirect
 )
